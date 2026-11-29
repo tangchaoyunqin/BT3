@@ -1,49 +1,55 @@
 {
- "updated": "2026-11-29T18:34:31+00:00",
+ "updated": "2026-11-29T19:36:38+00:00",
  "sources": {
   "etf": {
    "ok": false,
-   "at": "2026-11-29T18:34:32+00:00",
-   "error": "Farside 表格中未找到 Total 列 (页面结构可能已变)",
+   "at": "2026-11-29T19:36:38+00:00",
+   "error": "500 Server Error: Internal Server Error for url: https://farside.co.uk/btc/",
    "fallback": "无可用数据"
   },
   "stable": {
    "ok": true,
-   "at": "2026-11-29T18:34:32+00:00"
+   "at": "2026-11-29T19:36:39+00:00"
   },
   "macro": {
    "ok": false,
-   "at": "2026-11-29T18:34:52+00:00",
+   "at": "2026-11-29T19:36:59+00:00",
    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
    "fallback": "无可用数据"
   },
   "premium": {
-   "ok": true,
-   "at": "2026-11-29T18:34:53+00:00"
+   "ok": false,
+   "at": "2026-11-29T19:36:59+00:00",
+   "error": "451 Client Error:  for url: https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT",
+   "fallback": "上次成功值"
   },
   "derivs": {
-   "ok": true,
-   "at": "2026-11-29T18:34:54+00:00"
+   "ok": false,
+   "at": "2026-11-29T19:36:59+00:00",
+   "error": "451 Client Error:  for url: https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=500",
+   "fallback": "上次成功值"
   },
   "trend": {
-   "ok": true,
-   "at": "2026-11-29T18:34:54+00:00"
+   "ok": false,
+   "at": "2026-11-29T19:36:59+00:00",
+   "error": "451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=500",
+   "fallback": "上次成功值"
   },
   "cot": {
    "ok": true,
-   "at": "2026-11-29T18:34:54+00:00"
+   "at": "2026-11-29T19:37:00+00:00"
   },
   "onchain": {
    "ok": true,
-   "at": "2026-11-29T18:35:02+00:00"
+   "at": "2026-11-29T19:37:06+00:00"
   },
   "deribit": {
    "ok": true,
-   "at": "2026-11-29T18:35:02+00:00"
+   "at": "2026-11-29T19:37:06+00:00"
   },
   "extra": {
    "ok": true,
-   "at": "2026-11-29T18:36:22+00:00"
+   "at": "2026-11-29T19:38:26+00:00"
   }
  },
  "notes": {
@@ -3338,7 +3344,7 @@
   "2026-11-26": 282151785919.0,
   "2026-11-27": 281867851495.0,
   "2026-11-28": 281317379458.0,
-  "2026-11-29": 280756791287.01
+  "2026-11-29": 280765378231.8
  },
  "macro": null,
  "premium": {
@@ -4834,10 +4840,10 @@
   "attribution": "数据来源: Kote Charts (kotecharts.com)"
  },
  "deribit": {
-  "put_call_oi": 0.8136,
-  "btc_options_oi": 344561.2,
-  "dvol": 53.06,
-  "dvol_chg_7d": -0.0569,
+  "put_call_oi": 0.8137,
+  "btc_options_oi": 344848.2,
+  "dvol": 53.2,
+  "dvol_chg_7d": -0.0535,
   "asof": "2026-11-29"
  },
  "extra": {
@@ -4869,12 +4875,12 @@
    "value": null,
    "asof": null,
    "status": "miss",
-   "note": "Farside 表格中未找到 Total 列 (页面结构可能已变)"
+   "note": "500 Server Error: Internal Server Error "
   },
   {
    "cat": "资金",
    "name": "稳定币总市值(美元)",
-   "value": 280756791287.01,
+   "value": 280765378231.8,
    "asof": "2026-11-29",
    "status": "ok",
    "note": ""
@@ -4933,7 +4939,7 @@
    "value": -0.00116,
    "asof": "2026-11-29",
    "status": "ok",
-   "note": ""
+   "note": "沿用上次值"
   },
   {
    "cat": "合约",
@@ -4941,7 +4947,7 @@
    "value": 0.9516,
    "asof": "2026-11-28",
    "status": "ok",
-   "note": ""
+   "note": "沿用上次值"
   },
   {
    "cat": "合约",
@@ -4949,7 +4955,7 @@
    "value": 3.0177,
    "asof": "2026-11-29",
    "status": "ok",
-   "note": ""
+   "note": "沿用上次值"
   },
   {
    "cat": "合约",
@@ -4957,7 +4963,7 @@
    "value": 2.0286,
    "asof": "2026-11-29",
    "status": "ok",
-   "note": ""
+   "note": "沿用上次值"
   },
   {
    "cat": "合约",
@@ -4965,12 +4971,12 @@
    "value": 5.7e-05,
    "asof": "2026-11-29",
    "status": "ok",
-   "note": ""
+   "note": "沿用上次值"
   },
   {
    "cat": "期权",
    "name": "Deribit BTC 看跌/看涨持仓比",
-   "value": 0.8136,
+   "value": 0.8137,
    "asof": "2026-11-29",
    "status": "ok",
    "note": ""
@@ -4978,7 +4984,7 @@
   {
    "cat": "期权",
    "name": "BTC 隐含波动率 DVOL",
-   "value": 53.06,
+   "value": 53.2,
    "asof": "2026-11-29",
    "status": "ok",
    "note": ""
@@ -4989,7 +4995,7 @@
    "value": -0.1727,
    "asof": "2026-11-29",
    "status": "ok",
-   "note": ""
+   "note": "沿用上次值"
   },
   {
    "cat": "链上",
