@@ -1,55 +1,55 @@
 {
- "updated": "2026-12-09T03:20:58+00:00",
+ "updated": "2026-12-09T04:59:02+00:00",
  "sources": {
   "etf": {
    "ok": false,
-   "at": "2026-12-09T03:20:59+00:00",
+   "at": "2026-12-09T04:59:02+00:00",
    "error": "Farside 表格中未找到 Total 列 (页面结构可能已变)",
    "fallback": "无可用数据"
   },
   "stable": {
    "ok": true,
-   "at": "2026-12-09T03:20:59+00:00"
+   "at": "2026-12-09T04:59:03+00:00"
   },
   "macro": {
    "ok": false,
-   "at": "2026-12-09T03:21:19+00:00",
+   "at": "2026-12-09T04:59:23+00:00",
    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
    "fallback": "无可用数据"
   },
   "premium": {
    "ok": false,
-   "at": "2026-12-09T03:21:19+00:00",
+   "at": "2026-12-09T04:59:23+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT",
    "fallback": "上次成功值"
   },
   "derivs": {
    "ok": false,
-   "at": "2026-12-09T03:21:19+00:00",
+   "at": "2026-12-09T04:59:23+00:00",
    "error": "451 Client Error:  for url: https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=500",
    "fallback": "上次成功值"
   },
   "trend": {
    "ok": false,
-   "at": "2026-12-09T03:21:19+00:00",
+   "at": "2026-12-09T04:59:24+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=500",
    "fallback": "上次成功值"
   },
   "cot": {
    "ok": true,
-   "at": "2026-12-09T03:21:20+00:00"
+   "at": "2026-12-09T04:59:24+00:00"
   },
   "onchain": {
    "ok": true,
-   "at": "2026-12-09T03:21:27+00:00"
+   "at": "2026-12-09T04:59:29+00:00"
   },
   "deribit": {
    "ok": true,
-   "at": "2026-12-09T03:21:28+00:00"
+   "at": "2026-12-09T04:59:29+00:00"
   },
   "extra": {
    "ok": true,
-   "at": "2026-12-09T03:22:48+00:00"
+   "at": "2026-12-09T05:00:50+00:00"
   }
  },
  "notes": {
@@ -3354,7 +3354,7 @@
   "2026-12-06": 278137507259.0,
   "2026-12-07": 278599498767.0,
   "2026-12-08": 279389931351.0,
-  "2026-12-09": 280102136129.64
+  "2026-12-09": 280101355038.53
  },
  "macro": null,
  "premium": {
@@ -4828,8 +4828,8 @@
    },
    "ssr": {
     "id": "ssr",
-    "value": 3.453,
-    "asof": "2026-12-07"
+    "value": 3.435,
+    "asof": "2026-12-08"
    },
    "exchange_reserve": {
     "id": "exchange-reserve",
@@ -4838,22 +4838,22 @@
    },
    "whale_acc": {
     "id": "whale-accumulation-score",
-    "value": 47400.0,
-    "asof": "2026-12-07"
+    "value": 47285.0,
+    "asof": "2026-12-08"
    },
    "etf_flows": {
     "id": "etf-flows",
-    "value": 5362.9,
-    "asof": "2026-12-07"
+    "value": -298.2,
+    "asof": "2026-12-08"
    }
   },
   "attribution": "数据来源: Kote Charts (kotecharts.com)"
  },
  "deribit": {
-  "put_call_oi": 0.7805,
-  "btc_options_oi": 476448.6,
-  "dvol": 75.21,
-  "dvol_chg_7d": 0.585,
+  "put_call_oi": 0.7807,
+  "btc_options_oi": 476764.8,
+  "dvol": 74.68,
+  "dvol_chg_7d": 0.6182,
   "asof": "2026-12-09"
  },
  "extra": {
@@ -4890,7 +4890,7 @@
   {
    "cat": "资金",
    "name": "稳定币总市值(美元)",
-   "value": 280102136129.64,
+   "value": 280101355038.53,
    "asof": "2026-12-09",
    "status": "ok",
    "note": ""
@@ -4986,7 +4986,7 @@
   {
    "cat": "期权",
    "name": "Deribit BTC 看跌/看涨持仓比",
-   "value": 0.7805,
+   "value": 0.7807,
    "asof": "2026-12-09",
    "status": "ok",
    "note": ""
@@ -4994,7 +4994,7 @@
   {
    "cat": "期权",
    "name": "BTC 隐含波动率 DVOL",
-   "value": 75.21,
+   "value": 74.68,
    "asof": "2026-12-09",
    "status": "ok",
    "note": ""
@@ -5058,8 +5058,8 @@
   {
    "cat": "资金",
    "name": "稳定币供应比率(SSR)",
-   "value": 3.453,
-   "asof": "2026-12-07",
+   "value": 3.435,
+   "asof": "2026-12-08",
    "status": "ok",
    "note": ""
   },
@@ -5074,16 +5074,16 @@
   {
    "cat": "链上",
    "name": "巨鲸积累/派发得分",
-   "value": 47400.0,
-   "asof": "2026-12-07",
+   "value": 47285.0,
+   "asof": "2026-12-08",
    "status": "ok",
    "note": ""
   },
   {
    "cat": "资金",
    "name": "ETF资金流(Kote,交叉验证)",
-   "value": 5362.9,
-   "asof": "2026-12-07",
+   "value": -298.2,
+   "asof": "2026-12-08",
    "status": "ok",
    "note": ""
   },
