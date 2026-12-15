@@ -1,55 +1,57 @@
 {
- "updated": "2026-12-15T07:11:29+00:00",
+ "updated": "2026-12-15T09:10:13+00:00",
  "sources": {
   "etf": {
    "ok": false,
-   "at": "2026-12-15T07:11:30+00:00",
+   "at": "2026-12-15T09:10:14+00:00",
    "error": "Farside 表格中未找到 Total 列 (页面结构可能已变)",
    "fallback": "无可用数据"
   },
   "stable": {
    "ok": true,
-   "at": "2026-12-15T07:11:31+00:00"
+   "at": "2026-12-15T09:10:14+00:00"
   },
   "macro": {
    "ok": false,
-   "at": "2026-12-15T07:11:51+00:00",
+   "at": "2026-12-15T09:10:34+00:00",
    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
    "fallback": "无可用数据"
   },
   "premium": {
    "ok": false,
-   "at": "2026-12-15T07:11:51+00:00",
+   "at": "2026-12-15T09:10:34+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT",
    "fallback": "上次成功值"
   },
   "derivs": {
    "ok": false,
-   "at": "2026-12-15T07:11:51+00:00",
+   "at": "2026-12-15T09:10:34+00:00",
    "error": "451 Client Error:  for url: https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=500",
    "fallback": "上次成功值"
   },
   "trend": {
    "ok": false,
-   "at": "2026-12-15T07:11:51+00:00",
+   "at": "2026-12-15T09:10:34+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=500",
    "fallback": "上次成功值"
   },
   "cot": {
    "ok": true,
-   "at": "2026-12-15T07:11:52+00:00"
+   "at": "2026-12-15T09:10:35+00:00"
   },
   "onchain": {
    "ok": true,
-   "at": "2026-12-15T07:12:01+00:00"
+   "at": "2026-12-15T09:10:40+00:00"
   },
   "deribit": {
-   "ok": true,
-   "at": "2026-12-15T07:12:01+00:00"
+   "ok": false,
+   "at": "2026-12-15T09:10:40+00:00",
+   "error": "503 Server Error: Service Unavailable for url: https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option",
+   "fallback": "上次成功值"
   },
   "extra": {
    "ok": true,
-   "at": "2026-12-15T07:13:22+00:00"
+   "at": "2026-12-15T09:12:00+00:00"
   }
  },
  "notes": {
@@ -3360,7 +3362,7 @@
   "2026-12-12": 280854481623.0,
   "2026-12-13": 281088810373.0,
   "2026-12-14": 281059983985.0,
-  "2026-12-15": 280843829220.39
+  "2026-12-15": 280805825337.29
  },
  "macro": null,
  "premium": {
@@ -4892,7 +4894,7 @@
   {
    "cat": "资金",
    "name": "稳定币总市值(美元)",
-   "value": 280843829220.39,
+   "value": 280805825337.29,
    "asof": "2026-12-15",
    "status": "ok",
    "note": ""
@@ -4991,7 +4993,7 @@
    "value": 0.8215,
    "asof": "2026-12-15",
    "status": "ok",
-   "note": ""
+   "note": "沿用上次值"
   },
   {
    "cat": "期权",
@@ -4999,7 +5001,7 @@
    "value": 79.57,
    "asof": "2026-12-15",
    "status": "ok",
-   "note": ""
+   "note": "沿用上次值"
   },
   {
    "cat": "趋势",
