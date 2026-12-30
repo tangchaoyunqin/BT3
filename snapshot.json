@@ -1,57 +1,55 @@
 {
- "updated": "2026-12-30T01:02:10+00:00",
+ "updated": "2026-12-30T07:52:10+00:00",
  "sources": {
   "etf": {
    "ok": false,
-   "at": "2026-12-30T01:02:10+00:00",
+   "at": "2026-12-30T07:52:11+00:00",
    "error": "Farside 表格中未找到 Total 列 (页面结构可能已变)",
    "fallback": "无可用数据"
   },
   "stable": {
    "ok": true,
-   "at": "2026-12-30T01:02:10+00:00"
+   "at": "2026-12-30T07:52:11+00:00"
   },
   "macro": {
    "ok": false,
-   "at": "2026-12-30T01:02:31+00:00",
+   "at": "2026-12-30T07:52:31+00:00",
    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
    "fallback": "无可用数据"
   },
   "premium": {
    "ok": false,
-   "at": "2026-12-30T01:02:31+00:00",
+   "at": "2026-12-30T07:52:31+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT",
    "fallback": "上次成功值"
   },
   "derivs": {
    "ok": false,
-   "at": "2026-12-30T01:02:31+00:00",
+   "at": "2026-12-30T07:52:31+00:00",
    "error": "451 Client Error:  for url: https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=500",
    "fallback": "上次成功值"
   },
   "trend": {
    "ok": false,
-   "at": "2026-12-30T01:02:31+00:00",
+   "at": "2026-12-30T07:52:31+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=500",
    "fallback": "上次成功值"
   },
   "cot": {
    "ok": true,
-   "at": "2026-12-30T01:02:31+00:00"
+   "at": "2026-12-30T07:52:32+00:00"
   },
   "onchain": {
    "ok": true,
-   "at": "2026-12-30T01:02:38+00:00"
+   "at": "2026-12-30T07:52:40+00:00"
   },
   "deribit": {
-   "ok": false,
-   "at": "2026-12-30T01:02:38+00:00",
-   "error": "400 Client Error: Bad Request for url: https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&resolution=3600&start_timestamp=179798775819",
-   "fallback": "上次成功值"
+   "ok": true,
+   "at": "2026-12-30T07:52:40+00:00"
   },
   "extra": {
    "ok": true,
-   "at": "2026-12-30T01:03:58+00:00"
+   "at": "2026-12-30T07:54:01+00:00"
   }
  },
  "notes": {
@@ -3376,7 +3374,8 @@
   "2026-12-26": 278939210787.0,
   "2026-12-27": 279078575175.0,
   "2026-12-28": 279095982416.0,
-  "2026-12-29": 278746853470.43
+  "2026-12-29": 278746853470.0,
+  "2026-12-30": 278675718442.82
  },
  "macro": null,
  "premium": {
@@ -4846,8 +4845,8 @@
    },
    "ssr": {
     "id": "ssr",
-    "value": 3.501,
-    "asof": "2026-12-28"
+    "value": 3.438,
+    "asof": "2026-12-29"
    },
    "exchange_reserve": {
     "id": "exchange-reserve",
@@ -4856,23 +4855,23 @@
    },
    "whale_acc": {
     "id": "whale-accumulation-score",
-    "value": 48968.4,
-    "asof": "2026-12-28"
+    "value": 48023.0,
+    "asof": "2026-12-29"
    },
    "etf_flows": {
     "id": "etf-flows",
-    "value": 1423.4,
-    "asof": "2026-12-28"
+    "value": 281.1,
+    "asof": "2026-12-29"
    }
   },
   "attribution": "数据来源: Kote Charts (kotecharts.com)"
  },
  "deribit": {
-  "put_call_oi": 0.7875,
-  "btc_options_oi": 321535.9,
-  "dvol": 60.56,
-  "dvol_chg_7d": -0.0589,
-  "asof": "2026-12-29"
+  "put_call_oi": 0.792,
+  "btc_options_oi": 326133.1,
+  "dvol": 58.62,
+  "dvol_chg_7d": -0.1125,
+  "asof": "2026-12-30"
  },
  "extra": {
   "dxy": {
@@ -4908,8 +4907,8 @@
   {
    "cat": "资金",
    "name": "稳定币总市值(美元)",
-   "value": 278746853470.43,
-   "asof": "2026-12-29",
+   "value": 278675718442.82,
+   "asof": "2026-12-30",
    "status": "ok",
    "note": ""
   },
@@ -5004,18 +5003,18 @@
   {
    "cat": "期权",
    "name": "Deribit BTC 看跌/看涨持仓比",
-   "value": 0.7875,
-   "asof": "2026-12-29",
+   "value": 0.792,
+   "asof": "2026-12-30",
    "status": "ok",
-   "note": "沿用上次值"
+   "note": ""
   },
   {
    "cat": "期权",
    "name": "BTC 隐含波动率 DVOL",
-   "value": 60.56,
-   "asof": "2026-12-29",
+   "value": 58.62,
+   "asof": "2026-12-30",
    "status": "ok",
-   "note": "沿用上次值"
+   "note": ""
   },
   {
    "cat": "趋势",
@@ -5076,8 +5075,8 @@
   {
    "cat": "资金",
    "name": "稳定币供应比率(SSR)",
-   "value": 3.501,
-   "asof": "2026-12-28",
+   "value": 3.438,
+   "asof": "2026-12-29",
    "status": "ok",
    "note": ""
   },
@@ -5092,16 +5091,16 @@
   {
    "cat": "链上",
    "name": "巨鲸积累/派发得分",
-   "value": 48968.4,
-   "asof": "2026-12-28",
+   "value": 48023.0,
+   "asof": "2026-12-29",
    "status": "ok",
    "note": ""
   },
   {
    "cat": "资金",
    "name": "ETF资金流(Kote,交叉验证)",
-   "value": 1423.4,
-   "asof": "2026-12-28",
+   "value": 281.1,
+   "asof": "2026-12-29",
    "status": "ok",
    "note": ""
   },
