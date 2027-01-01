@@ -1,55 +1,55 @@
 {
- "updated": "2027-01-01T10:49:38+00:00",
+ "updated": "2027-01-01T18:40:37+00:00",
  "sources": {
   "etf": {
    "ok": false,
-   "at": "2027-01-01T10:49:39+00:00",
+   "at": "2027-01-01T18:40:38+00:00",
    "error": "Farside 表格中未找到 Total 列 (页面结构可能已变)",
    "fallback": "无可用数据"
   },
   "stable": {
    "ok": true,
-   "at": "2027-01-01T10:49:39+00:00"
+   "at": "2027-01-01T18:40:38+00:00"
   },
   "macro": {
    "ok": false,
-   "at": "2027-01-01T10:50:00+00:00",
+   "at": "2027-01-01T18:40:58+00:00",
    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
    "fallback": "无可用数据"
   },
   "premium": {
    "ok": false,
-   "at": "2027-01-01T10:50:00+00:00",
+   "at": "2027-01-01T18:40:58+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT",
    "fallback": "上次成功值"
   },
   "derivs": {
    "ok": false,
-   "at": "2027-01-01T10:50:00+00:00",
+   "at": "2027-01-01T18:40:58+00:00",
    "error": "451 Client Error:  for url: https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=500",
    "fallback": "上次成功值"
   },
   "trend": {
    "ok": false,
-   "at": "2027-01-01T10:50:00+00:00",
+   "at": "2027-01-01T18:40:59+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=500",
    "fallback": "上次成功值"
   },
   "cot": {
    "ok": true,
-   "at": "2027-01-01T10:50:01+00:00"
+   "at": "2027-01-01T18:40:59+00:00"
   },
   "onchain": {
    "ok": true,
-   "at": "2027-01-01T10:50:08+00:00"
+   "at": "2027-01-01T18:41:05+00:00"
   },
   "deribit": {
    "ok": true,
-   "at": "2027-01-01T10:50:08+00:00"
+   "at": "2027-01-01T18:41:06+00:00"
   },
   "extra": {
    "ok": true,
-   "at": "2027-01-01T10:51:28+00:00"
+   "at": "2027-01-01T18:42:26+00:00"
   }
  },
  "notes": {
@@ -3377,7 +3377,7 @@
   "2026-12-29": 278698626818.0,
   "2026-12-30": 278624635535.0,
   "2026-12-31": 278618475056.0,
-  "2027-01-01": 278144432103.53
+  "2027-01-01": 278130583909.98
  },
  "macro": null,
  "premium": {
@@ -4869,10 +4869,10 @@
   "attribution": "数据来源: Kote Charts (kotecharts.com)"
  },
  "deribit": {
-  "put_call_oi": 0.7741,
-  "btc_options_oi": 322472.8,
-  "dvol": 57.55,
-  "dvol_chg_7d": -0.0596,
+  "put_call_oi": 0.7727,
+  "btc_options_oi": 323955.7,
+  "dvol": 57.1,
+  "dvol_chg_7d": -0.0567,
   "asof": "2027-01-01"
  },
  "extra": {
@@ -4909,7 +4909,7 @@
   {
    "cat": "资金",
    "name": "稳定币总市值(美元)",
-   "value": 278144432103.53,
+   "value": 278130583909.98,
    "asof": "2027-01-01",
    "status": "ok",
    "note": ""
@@ -5005,7 +5005,7 @@
   {
    "cat": "期权",
    "name": "Deribit BTC 看跌/看涨持仓比",
-   "value": 0.7741,
+   "value": 0.7727,
    "asof": "2027-01-01",
    "status": "ok",
    "note": ""
@@ -5013,7 +5013,7 @@
   {
    "cat": "期权",
    "name": "BTC 隐含波动率 DVOL",
-   "value": 57.55,
+   "value": 57.1,
    "asof": "2027-01-01",
    "status": "ok",
    "note": ""
